@@ -1,4 +1,4 @@
-🤖 LLM Knowledge Assistant – Evidence-Based Document Q&A System
+#🤖 LLM Knowledge Assistant – Evidence-Based Document Q&A System
 
 An AI-powered Document Question Answering System built using Retrieval-Augmented Generation (RAG) to answer questions from research papers with supporting evidence and page citations.
 
