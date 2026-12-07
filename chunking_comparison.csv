@@ -1,0 +1,4 @@
+Question,Fixed Top-1 Source,Recursive Top-1 Source,Observation
+What is the Transformer architecture?,"BERT.pdf, Page 3","Attention_Is_All_You_Need.pdf, Page 3",Recursive retrieved original Transformer explanation first
+What is BERT model architecture?,"BERT.pdf, Page 3","BERT.pdf, Page 3",Fixed retrieved BERT architecture passage first
+What is GPT-3?,"GPT3.pdf, Page 1","GPT3.pdf, Page 1",Both retrieved GPT-3 introduction first
